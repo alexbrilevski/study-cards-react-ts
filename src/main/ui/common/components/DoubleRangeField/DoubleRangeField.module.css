@@ -17,6 +17,11 @@
   appearance: textfield;
 }
 
+.double-range-input:focus {
+  outline: none;
+  border-color: var(--focus-ring-color);
+}
+
 .double-range-input::-webkit-inner-spin-button,
 .double-range-input::-webkit-outer-spin-button {
   margin: 0;

@@ -22,6 +22,11 @@
   line-height: var(--line-height-m);
 }
 
+.search-field input:focus {
+  outline: none;
+  border-color: var(--focus-ring-color);
+}
+
 .search-field input:focus::placeholder {
   opacity: 0;
 }
