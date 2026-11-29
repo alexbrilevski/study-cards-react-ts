@@ -28,8 +28,7 @@ export const EditProfileForm: FC<EditProfileFormProps> = ({ user }) => {
   }, [error, dispatch]);
 
   const handleSaveName = (name: string) => {
-    if (error) dispatch(setEditProfileFormError(null));
-    dispatch(saveUpdatedUserData(name, user.avatar || ''));
+    dispatch(saveUpdatedUserData({ name, avatar: user.avatar || '' }));
   };
 
   const handleAvatarSelect = async (file: File) => {
@@ -37,7 +36,7 @@ export const EditProfileForm: FC<EditProfileFormProps> = ({ user }) => {
 
     try {
       const avatar = await resizeImage(file, AVATAR_SIZE);
-      dispatch(saveUpdatedUserData(user.name, avatar));
+      dispatch(saveUpdatedUserData({ name: user.name, avatar }));
     } catch (e) {
       const message = e instanceof Error ? e.message : 'The image could not be uploaded';
       dispatch(setEditProfileFormError(message));
