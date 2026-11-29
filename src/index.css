@@ -18,6 +18,7 @@
   --accent-color: #366eff;
   --accent-color-dark: #0038c7;
   --accent-color-light: rgba(54, 110, 255, 0.15);
+  --focus-ring-color: var(--accent-color);
   --success-color: #00d22b;
   --error-color: #ff3636;
   --info-color: var(--accent-color);
@@ -151,7 +152,11 @@
   padding: 0;
   box-sizing: border-box;
   border: 0;
-  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring-color);
+  outline-offset: 2px;
 }
 
 header,
