@@ -84,6 +84,18 @@
   cursor: pointer;
 }
 
+.double-range-thumb:focus-visible::-moz-range-thumb {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px var(--focus-ring-color);
+}
+
+.double-range-thumb:focus-visible::-webkit-slider-thumb {
+  box-shadow:
+    0 0 0 2px #fff,
+    0 0 0 4px var(--focus-ring-color);
+}
+
 .double-range-thumb:disabled::-moz-range-thumb {
   opacity: 0.5;
   cursor: auto;
