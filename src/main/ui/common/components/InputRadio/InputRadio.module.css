@@ -21,7 +21,6 @@
   background: var(--field-bg-default);
   border: 1px solid var(--radio-border-color);
   border-radius: 50%;
-  outline: none;
   transition: border var(--transition-ease);
   cursor: pointer;
 }
